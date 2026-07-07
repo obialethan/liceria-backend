@@ -1,0 +1,7 @@
+pandas
+psycopg2-binary
+fastapi
+pydantic
+uvicorn
+python-dotenv # TODO: consider removing in production
+google-genai
